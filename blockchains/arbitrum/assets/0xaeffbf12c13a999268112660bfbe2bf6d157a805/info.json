@@ -1,0 +1,11 @@
+{
+  "chainId": 42161,
+  "address": "0xaeffbf12c13a999268112660bfbe2bf6d157a805",
+  "name": "Pluto-i",
+  "symbol": "PLI",
+  "decimals": 18,
+  "logoURI": "https://raw.githubusercontent.com/YourGitHubUsername/assets/main/blockchains/arbitrum/assets/0xaeffbf12c13a999268112660bfbe2bf6d157a805/logo.png",
+  "website": "https://plutoi.ai",
+  "description": "AI-integrated token built on Arbitrum enabling subscription-based minting, community rewards, and cross-platform ecosystem utility.",
+  "tags": ["defi", "ai", "ecosystem"]
+}
